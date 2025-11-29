@@ -23,7 +23,7 @@ Click the links below to view each section:
 
 [1: Ethical Business Plan](https://github.com/hbui9-png/Group4-Project4-CS230.wiki.git)
 
-2: Cultural Policy
+[2: Cultural Policy](https://github.com/hbui9-png/Group4-Project4-CS230.wiki.git)
 
 3: Ethics Policy
 
