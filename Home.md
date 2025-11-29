@@ -21,17 +21,3 @@ PDF Full Report
 MP4 Presentation
 
 YouTube Presentation
-
-**Wiki Sections**
-
-Click the links below to view each section:
-
-1: Ethical Business Plan
-
-2: Cultural Policy
-
-3: Ethics Policy
-
-4: YouTube Presentation
-
-5: References
