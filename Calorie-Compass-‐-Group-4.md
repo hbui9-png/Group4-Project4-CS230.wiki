@@ -1,13 +1,15 @@
-Welcome to the Group4-Project4-CS230 wiki!
+
 Welcome to the Group4 - Project4 - CS230 Section 01 wiki!
 
-Team Members: Han Bui Nathan Scovis
+**Team Members:**
+Han Bui
+Nathan Scovis
 
-Welcome to our Project 4: Entrepreneurism & Ethics documentation.
+Project 4: Entrepreneurism & Ethics documentation.
 
 This wiki contains our full report, presentation links, and references.
 
-Project Files
+**Project Files**
 
 PDF Report:
 
@@ -15,7 +17,7 @@ MP4 Presentation:
 
 YouTube Presentation:
 
-Wiki Sections
+**Wiki Sections:**
 
 Click the links below to view each section:
 
