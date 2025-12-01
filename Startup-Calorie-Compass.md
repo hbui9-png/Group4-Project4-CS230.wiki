@@ -7,7 +7,7 @@ Welcome to the Group4 - Project4 - CS230 Section 01 wiki!
 
 Han Bui (pl8421)
 
-Nathan Scovis ()
+Nathan Scovis (ji5430)
 
 
 This wiki contains our full report, presentation links
@@ -16,9 +16,9 @@ This wiki contains our full report, presentation links
 
 Click the links below to view each section:
 
-PDF Full Report
+PDF Full Report:
 [Project 4_Group 4_CS230-01.pdf](https://github.com/user-attachments/files/23844106/Project.4_Group.4_CS230-01.pdf)
 
-MP4 Presentation
+MP4 Presentation:
 
-YouTube Presentation
+YouTube Presentation:
