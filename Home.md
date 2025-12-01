@@ -12,12 +12,12 @@ Nathan Scovis (ji5430)
 
 This wiki contains our full report, presentation links
 
-**Project Files**
+**Project Files:**
 
 Click the links below to view each section:
 
 PDF Full Report:
-[Project 4_Group 4_CS230-01.pdf](https://github.com/user-attachments/files/23844665/Project.4_Group.4_CS230-01.pdf)
+[Project Phase 3 - Final Report.pdf](https://github.com/user-attachments/files/23844884/Project.Phase.3.-.Final.Report.pdf)
 
 
 YouTube Presentation:
