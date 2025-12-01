@@ -17,7 +17,7 @@ This wiki contains our full report, presentation links
 Click the links below to view each section:
 
 PDF Full Report:
-[Project Phase 3 - Final Report.pdf](https://github.com/user-attachments/files/23844884/Project.Phase.3.-.Final.Report.pdf)
+[Project Phase 3 - Final Report.pdf](https://github.com/hbui9-png/Group4-Project4-CS230/blob/main/CS230%20Project%204.pdf)
 
 
 YouTube Presentation:
